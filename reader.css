@@ -1,0 +1,43 @@
+:root{color-scheme:light;--ink:#292b28;--muted:#898b82;--paper:#fbfaf6;--accent:#526c58;--line:#e8e6de;--size:20px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:ui-serif,"Songti SC","Noto Serif CJK SC",Georgia,serif}
+button,input,textarea{font:inherit}button{cursor:pointer}.topbar{position:sticky;top:0;z-index:5;height:58px;padding:0 28px;display:flex;align-items:center;justify-content:space-between;background:rgba(251,250,246,.95);border-bottom:1px solid var(--line);backdrop-filter:blur(12px);font-family:system-ui,sans-serif}.brand{font-size:14px;font-weight:650;letter-spacing:.08em;color:var(--accent)}.tools{display:flex;gap:8px;align-items:center}.tools button,.tools a{background:none;border:0;border-radius:7px;color:#6a7069;text-decoration:none;font-size:13px;padding:7px 9px}.tools button:hover,.tools a:hover{background:#ebece5;color:var(--ink)}
+.page{width:min(100% - 40px,760px);margin:64px auto 120px}.eyebrow{font:12px system-ui,sans-serif;letter-spacing:.15em;color:var(--accent);margin-bottom:20px}h1{font-size:clamp(30px,4vw,44px);line-height:1.45;letter-spacing:.025em;margin:0 0 20px;font-weight:650}#byline{font:14px system-ui,sans-serif;color:var(--muted);margin:0}.rule{height:1px;background:var(--line);margin:42px 0 48px}
+#article{font-size:var(--size);line-height:2.05;letter-spacing:.025em;overflow-wrap:anywhere}#article h2,#article h3,#article h4{line-height:1.5;margin:2em 0 .8em;font-weight:650}#article h2{font-size:1.32em}#article h3{font-size:1.15em}#article p,#article ul,#article ol,#article blockquote{margin:0 0 1.5em}#article li{margin:.4em 0}#article a{color:#405f7a;text-underline-offset:.22em}#article blockquote{margin-left:0;padding:.1em 1.2em;border-left:3px solid #c8d2c5;color:#586458}#article img{max-width:100%;height:auto;display:block;margin:2em auto}#article figure{margin:2em 0}#article figcaption{text-align:center;color:var(--muted);font:13px/1.6 system-ui,sans-serif}#article pre{white-space:pre-wrap;font-size:.75em;line-height:1.7}#article ::selection{background:#cbd8c5}.endmark{text-align:center;margin-top:80px;color:#b1b5a8;letter-spacing:1em}
+#article table{display:block;max-width:100%;overflow-x:auto;border-collapse:collapse;font:0.75em/1.6 system-ui,sans-serif;margin:1.5em 0}#article th,#article td{border:1px solid var(--line);padding:.5em .7em;text-align:left}#article dl{margin:1.5em 0}#article dt{font-weight:650}#article dd{margin:0 0 1em 1em}
+#quote-action{position:fixed;z-index:10;background:var(--ink);border:0;border-radius:8px;box-shadow:0 8px 24px #0002;color:white;padding:9px 14px;font:13px system-ui,sans-serif}.quote-card{margin:1.2em 0 2em;background:#f1f3ec;border:1px solid #dfe6da;border-radius:14px;padding:22px 24px;font-family:system-ui,sans-serif;line-height:1.6;letter-spacing:0}.quote-label{font-size:11px;font-weight:700;letter-spacing:.13em;color:var(--accent);text-transform:uppercase}.quote-text{border-left:2px solid #a7b8a6;padding:0 0 0 16px;margin:12px 0 18px;white-space:pre-wrap;font:17px/1.75 ui-serif,"Songti SC",serif}.quote-card label{display:block;font-size:13px;color:#60665e;margin-bottom:8px}.quote-card textarea{display:block;width:100%;min-height:125px;resize:vertical;background:#fff;border:1px solid #d8ded4;border-radius:9px;padding:13px 15px;font-size:15px;line-height:1.65;color:var(--ink)}.quote-card textarea:focus,#token:focus{outline:2px solid #a8bfaa;border-color:transparent}.quote-actions{display:flex;justify-content:flex-end;gap:10px;margin-top:13px}.quote-actions button,.dialog-actions button{border:0;border-radius:8px;padding:9px 14px;font-size:13px}.primary{background:var(--accent);color:white}.primary:hover{background:#405a46}.primary:disabled{opacity:.5;cursor:default}.quiet{background:transparent;color:#656b63}.quiet:hover{background:#e5e9e2}.result{font:13px/1.5 system-ui,sans-serif;margin:12px 0 0}.result a{color:#416d51}.result.error{color:#a13b31}#notice{padding:14px 17px;border-radius:10px;background:#f5e8e2;color:#8a4938;font:14px system-ui,sans-serif;margin-bottom:26px}
+dialog{width:min(92vw,490px);border:1px solid var(--line);border-radius:16px;padding:26px 30px;box-shadow:0 25px 100px #0003;background:var(--paper);color:var(--ink);font-family:system-ui,sans-serif}dialog::backdrop{background:#20271d75}dialog h2{font-size:21px;margin:0 0 12px}dialog p{font-size:14px;line-height:1.65;color:#656b63}dialog label{display:block;font-size:13px;margin:20px 0 8px}#token{width:100%;padding:11px 12px;border:1px solid #cfd7cc;border-radius:8px;background:white;font-size:15px}.small{font-size:12px}.dialog-actions{display:flex;gap:8px;justify-content:flex-end;margin-top:24px}.dialog-actions #remove-token{margin-right:auto;color:#a13b31}
+.publish-preview{margin-top:18px;padding:16px 18px;border:1px solid #dce2d8;border-radius:10px;background:#fbfaf6}.publish-preview summary{cursor:pointer;font-size:13px;font-weight:650;color:var(--accent)}.publish-preview blockquote{margin:15px 0 7px;padding-left:13px;border-left:2px solid #c9d3c6;font:16px/1.7 ui-serif,"Songti SC",serif;white-space:pre-wrap}.publish-preview>a{display:inline-block;color:#657267;font-size:12px;margin-bottom:12px}.preview-body{padding-top:12px;border-top:1px solid #e7e7df;font:15px/1.75 system-ui,sans-serif;white-space:pre-wrap;overflow-wrap:anywhere}.preview-body p{margin:0 0 .9em}.preview-body p:last-child{margin-bottom:0}.preview-placeholder{color:#9ca299}
+@media(max-width:640px){.topbar{padding:0 12px}.brand{display:none}.tools{width:100%;justify-content:space-between}.page{width:min(100% - 32px,760px);margin-top:42px}#article{line-height:1.9}.quote-card{padding:18px}}
+
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e8ebe4;--muted:#afb9ad;--paper:#171c19;--accent:#a9c9a9;--line:#384139}
+:root[data-theme="dark"] .topbar{background:rgba(23,28,25,.96)}
+:root[data-theme="dark"] .tools button,:root[data-theme="dark"] .tools a{color:#c2cbbf}
+:root[data-theme="dark"] .tools button:hover,:root[data-theme="dark"] .tools a:hover{background:#303a32;color:var(--ink)}
+:root[data-theme="dark"] #article a{color:#a8c8e3}
+:root[data-theme="dark"] #article blockquote{border-color:#6c8b70;color:#c5d4c4}
+:root[data-theme="dark"] #article ::selection{background:#527357;color:#fff}
+:root[data-theme="dark"] .endmark{color:#839185}
+:root[data-theme="dark"] #quote-action{background:#a9c9a9;color:#17251a;box-shadow:0 8px 24px #0007}
+:root[data-theme="dark"] .quote-card{background:#242d26;border-color:#455347}
+:root[data-theme="dark"] .quote-text{border-color:#759578}
+:root[data-theme="dark"] .quote-card label{color:#c1cbbf}
+:root[data-theme="dark"] .quote-card textarea,:root[data-theme="dark"] #token{background:#1c241e;border-color:#566356;color:var(--ink)}
+:root[data-theme="dark"] .quote-card textarea::placeholder,:root[data-theme="dark"] #token::placeholder{color:#a2afa2}
+:root[data-theme="dark"] .quote-card textarea:focus,:root[data-theme="dark"] #token:focus{outline-color:#a9c9a9}
+:root[data-theme="dark"] .primary{background:#a9c9a9;color:#17251a}
+:root[data-theme="dark"] .primary:hover{background:#c2dec1}
+:root[data-theme="dark"] .quiet{color:#c3cfc1}
+:root[data-theme="dark"] .quiet:hover{background:#344137}
+:root[data-theme="dark"] .result a{color:#b6d9bc}
+:root[data-theme="dark"] .result.error{color:#ffb0a4}
+:root[data-theme="dark"] #notice{background:#382b28;color:#ffc4b4}
+:root[data-theme="dark"] dialog{background:#202721;border-color:#4b584d}
+:root[data-theme="dark"] dialog::backdrop{background:#090d0bc9}
+:root[data-theme="dark"] dialog p,:root[data-theme="dark"] dialog label{color:#c1cbbf}
+:root[data-theme="dark"] .dialog-actions #remove-token{color:#ffb0a4}
+:root[data-theme="dark"] .publish-preview{background:#1b231d;border-color:#455347}
+:root[data-theme="dark"] .publish-preview blockquote{border-color:#759578}
+:root[data-theme="dark"] .publish-preview>a{color:#b7cdb5}
+:root[data-theme="dark"] .preview-body{border-color:#3e4b40}
+:root[data-theme="dark"] .preview-placeholder{color:#aab6a7}
+@media(max-width:640px){.tools{gap:2px;overflow-x:auto;white-space:nowrap}.tools button,.tools a{font-size:12px;padding:7px 6px}}

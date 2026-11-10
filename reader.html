@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>专注阅读</title>
+  <link rel="stylesheet" href="reader.css">
+  <script src="theme.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <span class="brand">专注阅读</span>
+    <div class="tools">
+      <button id="smaller" title="缩小字号">A−</button>
+      <button id="larger" title="放大字号">A＋</button>
+      <button id="theme-toggle" type="button" title="切换到深色模式" aria-label="切换到深色模式">深色</button>
+      <button id="fullscreen" title="只看阅读视窗">全屏</button>
+      <a id="source-link" target="_blank" rel="noopener noreferrer">原文</a>
+      <button id="reselect-body" type="button" title="在原网页重新选择整篇正文">正文不对？</button>
+      <button id="settings-button">Jant 设置</button>
+    </div>
+  </header>
+  <main class="page">
+    <div id="notice" role="status" hidden></div>
+    <div class="eyebrow" id="eyebrow">网页文章 · 专注阅读</div>
+    <h1 id="title"></h1>
+    <p id="byline"></p>
+    <div class="rule"></div>
+    <article id="article" aria-label="文章正文"></article>
+    <div class="endmark">· · ·</div>
+  </main>
+  <button id="quote-action" hidden>Quote 选中句子</button>
+  <dialog id="settings">
+    <form method="dialog" id="settings-form">
+      <h2>连接 Jant</h2>
+      <p>在你的 Jant 站点「Settings → API Tokens」创建令牌，粘贴在这里。令牌只保存在这台 Chrome 的本地存储中。</p>
+      <label for="jant-origin">你的 Jant 网址</label>
+      <input id="jant-origin" type="url" required placeholder="https://your-blog.jant.blog" autocomplete="off">
+      <label for="token">API Token</label>
+      <input id="token" type="password" placeholder="jnt_…" autocomplete="off" spellcheck="false">
+      <p class="small">Jant 当前令牌有站点完整读写权限。请只在你自己的 Chrome 用户资料中使用。</p>
+      <div class="dialog-actions">
+        <button type="button" id="remove-token" class="quiet">移除令牌</button>
+        <button type="button" id="close-settings" class="quiet">取消</button>
+        <button type="submit" class="primary">保存</button>
+      </div>
+    </form>
+  </dialog>
+  <script type="module" src="reader.js"></script>
+</body>
+</html>

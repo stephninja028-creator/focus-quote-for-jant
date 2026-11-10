@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "专注阅读 · Quote 到 Jant",
+  "version": "0.5.0",
+  "description": "专注阅读网页长文，划选句子写感悟，并发布到 Jant。",
+  "minimum_chrome_version": "116",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "在专注视窗阅读这篇文章"
+  },
+  "optional_host_permissions": [
+    "https://*/*"
+  ]
+}
