@@ -9,7 +9,7 @@ import { thoughtParagraphs } from '../format.mjs';
 test('two selections retain independent reflections, previews and publish payloads', async () => {
  const window=new Window({url:'https://extension.test/reader.html?id=test'});
  window.document.write(readFileSync(new URL('../reader.html',import.meta.url),'utf8'));
- window.confirm=()=>true;
+ window.confirm=()=>{ throw new Error('Publishing must not open a second confirmation dialog'); };
  const sent=[];
  const article={title:'A full article',url:'https://example.com/essay',author:'An author',siteName:'Example',html:`<ul><li><p>${'First paragraph. '.repeat(30)}</p></li><li><p>${'Second paragraph. '.repeat(30)}</p></li></ul>`};
  const chrome={storage:{local:{get:async()=>({jantConnection:{origin:'https://sample.jant.blog',token:'jnt_test'}})},session:{get:async()=>({'article:test':article})}},runtime:{sendMessage:async message=>{sent.push(message);return {ok:true,result:{url:'https://sample.jant.blog/test'}};}}};

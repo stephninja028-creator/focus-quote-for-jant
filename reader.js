@@ -210,7 +210,6 @@ async function submitQuote(quoteText, thoughts, button, result) {
   const { jantConnection } = await chrome.storage.local.get('jantConnection');
   if (!jantConnection) { result.textContent = '请先设置你的 Jant 网址和令牌。'; return; }
   const destinationOrigin = normalizeJantOrigin(jantConnection.origin);
-  if (!window.confirm(`将这条 Quote 和感悟公开发布到 ${destinationOrigin}？`)) return;
   button.disabled = true;
   button.textContent = '正在发布…';
   result.textContent = '';
